@@ -73,4 +73,13 @@ export const products: Product[] = [
     image: "https://picsum.photos/seed/keyboard/600/600",
     stock: 20,
   },
+    {
+    id: "9",
+    name: "Bluetooth Speaker",
+    description: "Portable waterproof speaker with deep bass and 12 hours of playtime.",
+    price: 1799,
+    category: "Electronics",
+    image: "https://picsum.photos/seed/speaker/600/600",
+    stock: 45,
+  },
 ];
